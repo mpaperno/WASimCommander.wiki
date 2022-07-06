@@ -19,3 +19,5 @@ looking" code and have the tool translate that to RPN, or even vice-versa (which
 code does).
 
 You can download their SDK [from here](https://www.prepar3d.com/support/sdk/), install it, then find the utility in the `Panels and User Interface\Panels` folder.  It's a standalone EXE file (and a help .txt file) so it could be copied to some other folder and the rest of the SDK could be safely removed.
+
+You can find a screenshot of the program at the bottom of the Prepar3D [RPN reference page](https://www.prepar3d.com/SDKv5/sdk/scripting/rpn_scripting.html#The%20Infix2Postfix%20Tool) (which is a good read in itself).
