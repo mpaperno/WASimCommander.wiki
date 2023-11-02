@@ -5,6 +5,7 @@
 
 ## Welcome to the WASimCommander wiki!
 
+**API Documentation is published at https://wasimcommander.max.paperno.us/**
 
 Currently this site is just used to host images.  But this will surely change soon!
 
